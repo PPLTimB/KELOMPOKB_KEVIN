@@ -225,6 +225,12 @@ const router = createRouter({
       component: UmkmEscrowView,
       meta: { requiresAuth: true, role: 'UMKM' },
     },
+    {
+      path: '/admin/pengguna',
+      name: 'admin-kelola-pengguna',
+      component: () => import('../views/admin/KelolaPenggunaView.vue'),
+      meta: { requiresAuth: true, role: 'ADMIN' },
+    },
   ],
 })
 
