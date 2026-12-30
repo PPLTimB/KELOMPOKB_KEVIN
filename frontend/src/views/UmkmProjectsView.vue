@@ -339,6 +339,21 @@ onMounted(() => {
             Pantau Progres
           </router-link>
 
+          <router-link
+            :to="`/umkm/pesanan/${item.id}/revisi`"
+            class="btn-secondary btn-sm"
+          >
+            Ajukan Revisi
+          </router-link>
+
+          <router-link
+            v-if="item.status === 'SELESAI'"
+            :to="`/umkm/pesanan/${item.id}/ulasan`"
+            class="btn-secondary btn-sm"
+          >
+            Beri Ulasan
+          </router-link>
+
           <button type="button" class="btn-secondary btn-sm" @click="openDetail(item.id)">
             Detail
           </button>
